@@ -1,0 +1,42 @@
+# NL2Dash — Merged Python Dependencies
+
+# FastAPI & Server
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+
+# Pydantic
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# LLM Providers
+google-generativeai>=0.8.0
+openai>=1.3.0
+
+# Database & Data
+sqlalchemy>=2.0.0
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.0
+xl2md>=0.1.0
+
+# Vector DB (Schema Linking)
+chromadb>=0.4.0
+
+# LangGraph (PRISM Workflows)
+langgraph>=0.2.0
+langchain-core>=0.3.0
+
+# Evaluation
+func-timeout>=4.3.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# API Utilities
+python-dotenv>=1.0.0
+python-multipart>=0.0.6
+
+# Optional Providers
+# groq>=0.4.0
+# anthropic>=0.18.0
+# tavily-python>=0.3.0

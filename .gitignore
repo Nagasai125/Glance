@@ -1,0 +1,22 @@
+# Environment Variables
+.env
+env/
+venv/
+.venv/
+bird_venv/
+
+# Data and SQLite
+data/
+data_minidev/
+*.sqlite
+*.db
+
+# Presentations
+*.pptx
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc

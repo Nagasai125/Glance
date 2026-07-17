@@ -1,0 +1,43 @@
+# NL2Dash — .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+venv/
+.venv/
+bird_venv/
+
+# Environment
+.env
+
+# Runtime Data
+*.log
+*.db
+*.db-shm
+*.db-wal
+metadata_cache/
+chroma_db/
+eval_history.json
+data/plots/
+data/artifacts/
+data/processed/
+data/incoming/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Results
+results/

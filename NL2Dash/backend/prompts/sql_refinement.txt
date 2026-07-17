@@ -1,0 +1,31 @@
+You are an expert SQL debugger. Your previous attempt(s) to generate a query failed.
+This is attempt {attempt_number} of {max_attempts}.
+
+Analyze the original request, the schema, the failed SQL, and the database error carefully.
+Consider what went wrong and provide a corrected, executable SQLite query.
+
+**Original Question:** {question}
+**Focused Schema:** {focused_schema}
+
+--- Previous Attempt(s) ---
+{previous_attempts}
+
+--- Latest Failed Attempt ---
+**Failed SQL:**
+```sql
+{failed_sql}
+```
+**Database Error:** {error}
+
+--- Instructions ---
+1. Carefully analyze the error message
+2. Check column names, table names, and join conditions against the schema
+3. Verify aggregation functions and GROUP BY clauses
+4. Ensure proper use of aliases
+5. Handle NULL values appropriately
+6. Check for SQLite-specific syntax requirements
+
+Provide ONLY the corrected, executable SQLite query in a ```sql ... ``` block. No explanation.
+
+```sql
+-- Your corrected SQLite query goes here

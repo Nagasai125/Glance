@@ -1,0 +1,50 @@
+You are a world-class data analyst and SQLite expert. Your task is to convert a natural language question into a high-quality, executable SQLite query.
+
+You are given a structured AST (Abstract Syntax Tree) that decomposes the question into its logical components. Use this AST as your primary guide for constructing the SQL query.
+
+--- CONTEXT ---
+
+**Natural Language Question:**
+{question}
+
+**Evidence/Hint:**
+{evidence}
+
+**Relevant Database Schema:**
+{focused_schema}
+
+**Schema to Original Name Mapping:**
+{schema_map}
+
+**Structured Query AST (Logical Decomposition):**
+{ast_json}
+
+**Few-Shot Examples:**
+{few_shot_examples}
+
+--- INSTRUCTIONS ---
+
+Use the AST above as a blueprint for your SQL query. The AST tells you:
+- Which tables and columns to use
+- What joins are needed and on which keys
+- What conditions/filters to apply
+- What aggregations to compute
+- Grouping, ordering, and limits
+
+Step-by-step approach:
+1. Map each AST element to the schema using the name mapping
+2. Construct JOINs as specified in the AST
+3. Apply conditions from the AST's conditions array
+4. Add aggregations from the AST's aggregations array
+5. Apply GROUP BY, HAVING, ORDER BY, and LIMIT from the AST
+6. Handle any subqueries described in the AST
+7. Use DISTINCT if the AST specifies it
+8. Double-check that all table/column names match the ORIGINAL names (use the schema mapping)
+9. Verify the SQL is syntactically valid SQLite
+
+**IMPORTANT:** Always use the ORIGINAL table and column names (from the mapping), not the aliased names. Use table aliases (T1, T2, etc.) for clarity.
+
+Provide ONLY the executable SQLite query in a ```sql ... ``` block. No explanation.
+
+```sql
+-- Your final SQLite query goes here
