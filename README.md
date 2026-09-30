@@ -1,4 +1,4 @@
-# NL2Dash — Natural Language to Unified Dashboards 🚀
+# Glance Natural Language to Unified Dashboards 🚀
 
 Welcome to our official submission for **Hacklanta**! 
 
